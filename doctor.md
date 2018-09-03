@@ -8,8 +8,10 @@ aliases:
     - 医生
   ja:
     - 医師
+  tr:
+    - doktor
 descriptions:
-    en: someone who treats diseases.
+  en: someone who treats diseases.
 ```
 ## castleconnolly.com
 ```yaml
