@@ -1,4 +1,4 @@
-## China->UK
+## China-to-UK
 ```yaml
 '*': ''
 ADDRESS: {'*': ''}
