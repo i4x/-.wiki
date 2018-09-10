@@ -4,7 +4,7 @@
 ADDRESS: {'*': ''}
 HS_CODE: {'*': ''}
 HS_CODE_DESC: {'*': ''}
-ID: {'*': ''}
+YEAR-ID: {'*': ''}
 IMPORTER: {'*': ''}
 MONTH: {'*': ''}
 POSTAL: {'*': ''}
