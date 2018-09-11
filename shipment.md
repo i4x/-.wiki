@@ -37,5 +37,4 @@ SHIPPER_ADDRESS: {'*': ''}
 SHIPPER_CODE: {'*': ''}
 SHIPPER_NAME: {'*': ''}
 UAH_PRICE: {'*': ''}
-'Unnamed: 0': {'*': ''}
 ```
