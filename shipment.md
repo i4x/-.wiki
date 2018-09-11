@@ -38,3 +38,33 @@ SHIPPER_CODE: {'*': ''}
 SHIPPER_NAME: {'*': ''}
 UAH_PRICE: {'*': ''}
 ```
+## China-to-Russia
+```yaml
+'*': ''
+BRAND: {'*': ''}
+CARGO_VALUE_USD: {'*': ''}
+CONSIGNEE_ADDRESS: {'*': ''}
+CONSIGNEE_CODE: {'*': ''}
+CONSIGNEE_NAME: {'*': ''}
+CUSTOMS_OFFICE_CODE_CROSS_BORDER: {'*': ''}
+DEST_COUNTRY_CODE: {'*': ''}
+DIRECTION: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+INCOTERMS: {'*': ''}
+MONTH: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY_CODE: {'*': ''}
+PAYEE_ADDRESS: {'*': ''}
+PAYEE_CODE: {'*': ''}
+PAYEE_NAME: {'*': ''}
+PLACE_OF_RECEIPT: {'*': ''}
+PRODUCER_NAME: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+SALES_COUNTRY_CODE: {'*': ''}
+SHIPPER_ADDRESS: {'*': ''}
+SHIPPER_CODE: {'*': ''}
+SHIPPER_NAME: {'*': ''}
+SHIPPING_COUNTRY_CODE: {'*': ''}
+YEAR: {'*': ''}
+```
