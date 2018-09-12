@@ -1,3 +1,76 @@
+## China-to-US
+```yaml
+'*': ''
+Actual Arrival Date: {'*': ''}
+Bill Type Code: {'*': ''}
+Bill of Lading: {'*': ''}
+CIF: {'*': ''}
+Carrier SASC Code: {'*': ''}
+'Consignee Address ': {'*': ''}
+Consignee Name: {'*': ''}
+Container Desc Code: {'*': ''}
+Container Id: {'*': ''}
+Container Load Status: {'*': ''}
+Container Size: {'*': ''}
+Container Type: {'*': ''}
+Container Type of Service: {'*': ''}
+Country: {'*': ''}
+Country Sure Level: {'*': ''}
+END: {'*': ''}
+Estimate Arrival Date: {'*': ''}
+HS Code: {'*': ''}
+HS Code Sure Level: {'*': ''}
+Inbond Type: {'*': ''}
+Indicator of true buyer: {'*': ''}
+Indicator of true supplier: {'*': ''}
+Last Vist Foreign Port: {'*': ''}
+Loading Port: {'*': ''}
+Manifest No: {'*': ''}
+Marks & Numbers: {'*': ''}
+Master Bill of Lading: {'*': ''}
+Measure: {'*': ''}
+Measure Unit: {'*': ''}
+Measure in CM: {'*': ''}
+Mode of Transportation: {'*': ''}
+'Notify Party Address ': {'*': ''}
+Notify Party Name: {'*': ''}
+Place of Receipt: {'*': ''}
+Product Desc: {'*': ''}
+Quantity: {'*': ''}
+Quantity Unit: {'*': ''}
+Raw Consignee Addr Others: {'*': ''}
+Raw Consignee Addr1: {'*': ''}
+Raw Consignee Addr2: {'*': ''}
+Raw Consignee Addr3: {'*': ''}
+Raw Consignee Addr4: {'*': ''}
+Raw Consignee Name: {'*': ''}
+Raw Notify Party Addr Others: {'*': ''}
+Raw Notify Party Addr1: {'*': ''}
+Raw Notify Party Addr2: {'*': ''}
+Raw Notify Party Addr3: {'*': ''}
+Raw Notify Party Addr4: {'*': ''}
+Raw Notify Party Name: {'*': ''}
+Raw Shipper Addr Others: {'*': ''}
+Raw Shipper Addr1: {'*': ''}
+Raw Shipper Addr2: {'*': ''}
+Raw Shipper Addr3: {'*': ''}
+Raw Shipper Addr4: {'*': ''}
+Raw Shipper Name: {'*': ''}
+'Shipper Address ': {'*': ''}
+Shipper Name: {'*': ''}
+System Identity Id: {'*': ''}
+TEU: {'*': ''}
+US Clearing District: {'*': ''}
+Unloading Port: {'*': ''}
+Vessel Code: {'*': ''}
+Vessel Country Code: {'*': ''}
+Vessel Name: {'*': ''}
+Voyage: {'*': ''}
+Weight: {'*': ''}
+Weight Unit: {'*': ''}
+Weight in KG: {'*': ''}
+```
+
 ## China-to-UK
 ```yaml
 '*': ''
