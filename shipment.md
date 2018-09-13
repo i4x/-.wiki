@@ -210,3 +210,42 @@ G5447: {'*': ''}
 GD1: {'*': ''}
 ND: {'*': ''}
 ```
+
+## China-to-Argentine
+```yaml
+'*': ''
+ATTRIBUTES: {'*': ''}
+BRAND: {'*': ''}
+CUSTOMS: {'*': ''}
+DAY: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ID: {'*': ''}
+IMPORT_ID: {'*': ''}
+INCOTERMS: {'*': ''}
+ITEM_CIF: {'*': ''}
+ITEM_FOB: {'*': ''}
+ITEM_FREIGHT: {'*': ''}
+ITEM_INSURANCE: {'*': ''}
+ITEM_NUMBER: {'*': ''}
+MONTH: {'*': ''}
+OPER_TYPE: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+ORIGIN_PORT: {'*': ''}
+PACKAGES: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+SUBITEM_FOB: {'*': ''}
+SUBITEM_NUMBER: {'*': ''}
+SUBITEM_QUANTITY: {'*': ''}
+TOTAL_CIF: {'*': ''}
+TOTAL_FOB: {'*': ''}
+TOTAL_FREIGHT: {'*': ''}
+TOTAL_INSURANCE: {'*': ''}
+TRANS_TYPE: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+VARIETY: {'*': ''}
+YEAR: {'*': ''}
+```
