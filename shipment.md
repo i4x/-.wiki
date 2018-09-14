@@ -249,3 +249,38 @@ UNIT_OF_QUANTITY: {'*': ''}
 VARIETY: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Peru
+```yaml
+'*': ''
+AD_VALOREM: {'*': ''}
+CONTROL_ID: {'*': ''}
+CUSTOMS: {'*': ''}
+DAY: {'*': ''}
+DESC1: {'*': ''}
+DESC2: {'*': ''}
+DESC3: {'*': ''}
+DESC4: {'*': ''}
+FOB: {'*': ''}
+FREIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ID: {'*': ''}
+INSURANCE: {'*': ''}
+MERCHANDISE_STATE: {'*': ''}
+MONTH: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+ORIGIN_PORT: {'*': ''}
+PACKAGES: {'*': ''}
+PHYSICAL_QUANTITY: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+SUPPLIER_NAME: {'*': ''}
+TYPE_OF_PACKAGE: {'*': ''}
+UNIT_OF_PHYSICAL_QUANTITY: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+VARIETEY: {'*': ''}
+YEAR: {'*': ''}
+```
