@@ -348,3 +348,28 @@ POSTAL: {'*': ''}
 TEL: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Pakistan
+```yaml
+'*': ''
+ARRIVAL_DATE: {'*': ''}
+BOL_DATE: {'*': ''}
+BOL_NUMBER: {'*': ''}
+CONSIGNEE: {'*': ''}
+CONTAINER: {'*': ''}
+G_WEIGHT: {'*': ''}
+IGM_DATE: {'*': ''}
+IGM_NO: {'*': ''}
+INDEX_NO: {'*': ''}
+MONTH: {'*': ''}
+PACKAGES: {'*': ''}
+PAKISTAN_PORT: {'*': ''}
+PLACE_OF_RECEIPT: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+SHIPPER: {'*': ''}
+TYPE_OF_PACKAGE: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+VESSEL_NAME: {'*': ''}
+YEAR: {'*': ''}
+```
