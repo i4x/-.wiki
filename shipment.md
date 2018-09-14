@@ -424,3 +424,32 @@ US_CIF: {'*': ''}
 US_FOB: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Paraguay
+```yaml
+'*': ''
+BL_NUMBER: {'*': ''}
+BRAND: {'*': ''}
+CIF: {'*': ''}
+CUSTOMS: {'*': ''}
+FOB: {'*': ''}
+FOB_UNIT: {'*': ''}
+FREIGHT: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ID: {'*': ''}
+INSURANCE: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORDER: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+REG_DATE: {'*': ''}
+SALER: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+TRANS_CORP: {'*': ''}
+TRANS_COUNTRY: {'*': ''}
+TRANS_TYPE: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+```
