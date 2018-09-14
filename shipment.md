@@ -453,3 +453,30 @@ TRANS_COUNTRY: {'*': ''}
 TRANS_TYPE: {'*': ''}
 UNIT_OF_QUANTITY: {'*': ''}
 ```
+
+## China-to-Uruguay
+```yaml
+'*': ''
+CIF: {'*': ''}
+CUSTOMS: {'*': ''}
+FREIGHT: {'*': ''}
+FREIGHT_CURRENCY: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ID: {'*': ''}
+INSURANCE: {'*': ''}
+INSURANCE_CURRENCY: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+PHYSICAL_QUANTITY: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+REG_DATE: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+TAX: {'*': ''}
+TRANS_CORP: {'*': ''}
+TRANS_TYPE: {'*': ''}
+UNIT_OF_PHYSICAL_QUANTITY: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+```
