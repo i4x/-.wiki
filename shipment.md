@@ -333,3 +333,18 @@ TYPE: {'*': ''}
 TYPE_OF_PACKAGE: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Korea
+```yaml
+'*': ''
+ADDRESS: {'*': ''}
+CONTACT: {'*': ''}
+EMAIL: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IM_EX: {'*': ''}
+MONTH: {'*': ''}
+POSTAL: {'*': ''}
+TEL: {'*': ''}
+YEAR: {'*': ''}
+```
