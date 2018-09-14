@@ -302,3 +302,34 @@ UNIT_OF_QUANTITY: {'*': ''}
 VARIETEY: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Costa-Rica
+```yaml
+'*': ''
+BRAND: {'*': ''}
+CIF: {'*': ''}
+CUSTOMS: {'*': ''}
+DAY: {'*': ''}
+DECLARATION_NUMBER: {'*': ''}
+EXCHANGE_RATE: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ADDRESS: {'*': ''}
+IMPORTER_ID: {'*': ''}
+MONTH: {'*': ''}
+N_WEIGHT: {'*': ''}
+PACKAGES: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+REMARKS: {'*': ''}
+SERIAL_NUMBER: {'*': ''}
+SHIPPING_NUMBER: {'*': ''}
+TOTAL_CIF: {'*': ''}
+TOTAL_G_WEIGHT: {'*': ''}
+TOTAL_INV: {'*': ''}
+TOTAL_N_WEIGHT: {'*': ''}
+TRANS_TYPE: {'*': ''}
+TYPE: {'*': ''}
+TYPE_OF_PACKAGE: {'*': ''}
+YEAR: {'*': ''}
+```
