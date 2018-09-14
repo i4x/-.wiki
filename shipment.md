@@ -373,3 +373,29 @@ UNIT_OF_QUANTITY: {'*': ''}
 VESSEL_NAME: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Panama
+```yaml
+'*': ''
+CIF: {'*': ''}
+CUSTOMS_ZONE: {'*': ''}
+DAY: {'*': ''}
+DECLARATION_NUMBER: {'*': ''}
+FOB: {'*': ''}
+FREIGHT: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ID: {'*': ''}
+INSURANCE: {'*': ''}
+MONTH: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+PACKAGES: {'*': ''}
+PORT: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+TRANS_TYPE: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+YEAR: {'*': ''}
+```
