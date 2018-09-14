@@ -480,3 +480,45 @@ TRANS_TYPE: {'*': ''}
 UNIT_OF_PHYSICAL_QUANTITY: {'*': ''}
 UNIT_OF_QUANTITY: {'*': ''}
 ```
+
+## China-to-Ecuador
+```yaml
+'*': ''
+AD_VALOREM: {'*': ''}
+ARRIVAL_DATE: {'*': ''}
+BL_NUMBER: {'*': ''}
+BRAND: {'*': ''}
+CIF: {'*': ''}
+CONDITION: {'*': ''}
+CONTAINER: {'*': ''}
+CUSTOMS: {'*': ''}
+CUSTOMS_AGENT: {'*': ''}
+DECLARATION_NUMBER: {'*': ''}
+DEPOSIT: {'*': ''}
+EMB: {'*': ''}
+FOB: {'*': ''}
+FREIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+HS_CODE_DESC: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ID: {'*': ''}
+INSURANCE: {'*': ''}
+ITEM_NUMBER: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+PACKAGES: {'*': ''}
+PORT: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+REF_NO: {'*': ''}
+REG_DATE: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+SHIPPER: {'*': ''}
+SHIPPING_COUNTRY: {'*': ''}
+SHIP_NAME: {'*': ''}
+TRANS_AGENT: {'*': ''}
+TRANS_CORP: {'*': ''}
+TRANS_TYPE: {'*': ''}
+TYPE_OF_IMPORT: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+```
