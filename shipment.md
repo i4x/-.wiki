@@ -399,3 +399,28 @@ TRANS_TYPE: {'*': ''}
 UNIT_OF_QUANTITY: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Venezuela
+```yaml
+'*': ''
+BL: {'*': ''}
+BO_CIF: {'*': ''}
+BO_FOB: {'*': ''}
+CHAPTER: {'*': ''}
+CHAPTER_DESC: {'*': ''}
+CUSTOM: {'*': ''}
+EMBARQ_PORT: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+HS_CODE_DESC: {'*': ''}
+IMPORTER: {'*': ''}
+MONTH: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+RECORD: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+TRANS_TYPE: {'*': ''}
+US_CIF: {'*': ''}
+US_FOB: {'*': ''}
+YEAR: {'*': ''}
+```
