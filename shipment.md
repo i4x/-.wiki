@@ -553,3 +553,51 @@ UNIT_PRICE_EURO: {'*': ''}
 UNIT_PRICE_INV: {'*': ''}
 UNIT_PRICE_USD: {'*': ''}
 ```
+
+## China-to-Chile
+```yaml
+'*': ''
+BRAND: {'*': ''}
+CIF: {'*': ''}
+CIF_UNIT: {'*': ''}
+CONTROL_ID: {'*': ''}
+CUSTOMS: {'*': ''}
+DAY: {'*': ''}
+DESC: {'*': ''}
+DEST_PORT: {'*': ''}
+ECONOMIC_ZONE: {'*': ''}
+FOB: {'*': ''}
+FOB_UNIT: {'*': ''}
+FREIGHT: {'*': ''}
+G_WEIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+HS_CODE_DESC: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ECONOMIC_KEY: {'*': ''}
+IMPORTER_ID: {'*': ''}
+INCOTERMS: {'*': ''}
+INSURANCE: {'*': ''}
+MANIFEST_DATE: {'*': ''}
+MANIFEST_NUMBER: {'*': ''}
+MONTH: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+ORIGIN_PORT: {'*': ''}
+PACKAGES: {'*': ''}
+PAYMENT: {'*': ''}
+PRODUCT: {'*': ''}
+QUANTITY: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+TAX: {'*': ''}
+TRANS_CORP: {'*': ''}
+TRANS_CORP_COUNTRY: {'*': ''}
+TRANS_DOC_DATE: {'*': ''}
+TRANS_DOC_NUMBER: {'*': ''}
+TRANS_TYPE: {'*': ''}
+TYPE_OF_LOAD: {'*': ''}
+TYPE_OF_PACKAGE: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+US_TAX: {'*': ''}
+VARIETEY: {'*': ''}
+VERIFIER: {'*': ''}
+YEAR: {'*': ''}
+```
