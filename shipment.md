@@ -601,3 +601,38 @@ VARIETEY: {'*': ''}
 VERIFIER: {'*': ''}
 YEAR: {'*': ''}
 ```
+
+## China-to-Colombia
+```yaml
+'*': ''
+CIF: {'*': ''}
+CONTROL_ID: {'*': ''}
+CUSTOMS: {'*': ''}
+DAY: {'*': ''}
+EXPORTER: {'*': ''}
+EXPORTER_ADDRESS: {'*': ''}
+EXPORTER_CITY: {'*': ''}
+EXPORTER_CONTACT: {'*': ''}
+EXPORTER_COUNTRY: {'*': ''}
+FOB: {'*': ''}
+FREIGHT: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER: {'*': ''}
+IMPORTER_ADDRESS: {'*': ''}
+IMPORTER_DEPARTMENT: {'*': ''}
+IMPORTER_ID: {'*': ''}
+IMPORTER_TEL: {'*': ''}
+INSURANCE: {'*': ''}
+MONTH: {'*': ''}
+N_WEIGHT: {'*': ''}
+ORIGIN_COUNTRY: {'*': ''}
+PAYMENT: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+SALES_COUNTRY: {'*': ''}
+TAX: {'*': ''}
+TRANS_CORP: {'*': ''}
+TRANS_TYPE: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+YEAR: {'*': ''}
+```
