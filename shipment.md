@@ -522,3 +522,34 @@ TRANS_TYPE: {'*': ''}
 TYPE_OF_IMPORT: {'*': ''}
 UNIT_OF_QUANTITY: {'*': ''}
 ```
+
+## China-to-India
+```yaml
+'*': ''
+BANK: {'*': ''}
+BE_NUMBER: {'*': ''}
+CITY: {'*': ''}
+CONTACT_1: {'*': ''}
+CONTACT_2: {'*': ''}
+CUSTOM_AGENT: {'*': ''}
+EMAIL: {'*': ''}
+FAX: {'*': ''}
+HS_CODE: {'*': ''}
+IMPORTER_ADDRESS_1: {'*': ''}
+IMPORTER_ADDRESS_2: {'*': ''}
+IMPORTER_ID: {'*': ''}
+IMPORTER_NAME: {'*': ''}
+ORIGIN_PORT: {'*': ''}
+POSTAL: {'*': ''}
+PRODUCT_DESC: {'*': ''}
+QUANTITY: {'*': ''}
+REG_DATE: {'*': ''}
+SUPPLIER_ADDRESS: {'*': ''}
+SUPPLIER_COUNTRY: {'*': ''}
+SUPPLIER_NAME: {'*': ''}
+TEL: {'*': ''}
+UNIT_OF_QUANTITY: {'*': ''}
+UNIT_PRICE_EURO: {'*': ''}
+UNIT_PRICE_INV: {'*': ''}
+UNIT_PRICE_USD: {'*': ''}
+```
