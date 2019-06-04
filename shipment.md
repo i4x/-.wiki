@@ -1,3 +1,652 @@
+## Combined Fieldset
+```yaml
+'*': ''
+ADDRESS:
+  '*': ''
+AD_VALOREM:
+  '*': ''
+AIRLINE_NAME:
+  '*': ''
+ARRIVAL_DATE:
+  '*': ''
+ATTRIBUTES:
+  '*': ''
+Actual Arrival Date:
+  '*': ''
+BANK:
+  '*': ''
+BANK_ACCOUNT_NO:
+  '*': ''
+BANK_BRANCH_LOC_CODE:
+  '*': ''
+BANK_CODE:
+  '*': ''
+BANK_NAME:
+  '*': ''
+BE_NUMBER:
+  '*': ''
+BL:
+  '*': ''
+BL_NUMBER:
+  '*': ''
+BOL_DATE:
+  '*': ''
+BOL_NUMBER:
+  '*': ''
+BO_CIF:
+  '*': ''
+BO_FOB:
+  '*': ''
+BRAND:
+  '*': ''
+Bill Type Code:
+  '*': ''
+Bill of Lading:
+  '*': ''
+CARGO_VALUE_USD:
+  '*': ''
+CHAPTER:
+  '*': ''
+CHAPTER_DESC:
+  '*': ''
+CIF:
+  '*': ''
+CIF_UNIT:
+  '*': ''
+CITY:
+  '*': ''
+COMMERCIAL_QUANTITY:
+  '*': ''
+CONDITION:
+  '*': ''
+CONSIGNEE:
+  '*': ''
+CONSIGNEE_ADDRESS:
+  '*': ''
+CONSIGNEE_CODE:
+  '*': ''
+CONSIGNEE_NAME:
+  '*': ''
+CONTACT:
+  '*': ''
+CONTACT_1:
+  '*': ''
+CONTACT_2:
+  '*': ''
+CONTAINER:
+  '*': ''
+CONTROL_ID:
+  '*': ''
+CURRENCY_NAME:
+  '*': ''
+CUSTOM:
+  '*': ''
+CUSTOMS:
+  '*': ''
+CUSTOMS_AGENT:
+  '*': ''
+CUSTOMS_OFFICE_CODE:
+  '*': ''
+CUSTOMS_OFFICE_CODE_CROSS_BORDER:
+  '*': ''
+CUSTOMS_ZONE:
+  '*': ''
+CUSTOM_AGENT:
+  '*': ''
+Carrier SASC Code:
+  '*': ''
+'Consignee Address ':
+  '*': ''
+Consignee Name:
+  '*': ''
+Container Desc Code:
+  '*': ''
+Container Id:
+  '*': ''
+Container Load Status:
+  '*': ''
+Container Size:
+  '*': ''
+Container Type:
+  '*': ''
+Container Type of Service:
+  '*': ''
+Country:
+  '*': ''
+Country Sure Level:
+  '*': ''
+DAY:
+  '*': ''
+DECLARATION_NUMBER:
+  '*': ''
+DEPOSIT:
+  '*': ''
+DESC:
+  '*': ''
+DESC1:
+  '*': ''
+DESC2:
+  '*': ''
+DESC3:
+  '*': ''
+DESC4:
+  '*': ''
+DEST_COUNTRY_CODE:
+  '*': ''
+DEST_PORT:
+  '*': ''
+DIRECTION:
+  '*': ''
+ECONOMIC_ZONE:
+  '*': ''
+EMAIL:
+  '*': ''
+EMB:
+  '*': ''
+EMBARQ_PORT:
+  '*': ''
+END:
+  '*': ''
+EXCHANGE_RATE:
+  '*': ''
+EXPORTER:
+  '*': ''
+EXPORTER_ADDRESS:
+  '*': ''
+EXPORTER_CITY:
+  '*': ''
+EXPORTER_CONTACT:
+  '*': ''
+EXPORTER_COUNTRY:
+  '*': ''
+Estimate Arrival Date:
+  '*': ''
+FAX:
+  '*': ''
+FLIGHT_NO:
+  '*': ''
+FOB:
+  '*': ''
+FOB_UNIT:
+  '*': ''
+FREIGHT:
+  '*': ''
+FREIGHT_CURRENCY:
+  '*': ''
+G012:
+  '*': ''
+G021:
+  '*': ''
+G022:
+  '*': ''
+G023:
+  '*': ''
+G024B:
+  '*': ''
+G071:
+  '*': ''
+G072:
+  '*': ''
+G073:
+  '*': ''
+G081:
+  '*': ''
+G082:
+  '*': ''
+G083:
+  '*': ''
+G084B:
+  '*': ''
+G091:
+  '*': ''
+G092:
+  '*': ''
+G093:
+  '*': ''
+G094B:
+  '*': ''
+G11:
+  '*': ''
+G121:
+  '*': ''
+G141:
+  '*': ''
+G142:
+  '*': ''
+G143:
+  '*': ''
+G144B:
+  '*': ''
+G15:
+  '*': ''
+G15A:
+  '*': ''
+G16:
+  '*': ''
+G19:
+  '*': ''
+G202:
+  '*': ''
+G2021:
+  '*': ''
+G221:
+  '*': ''
+G230:
+  '*': ''
+G301:
+  '*': ''
+G31_1:
+  '*': ''
+G31_11:
+  '*': ''
+G31_12:
+  '*': ''
+G31_13:
+  '*': ''
+G31_2:
+  '*': ''
+G31_3:
+  '*': ''
+G31_7:
+  '*': ''
+G31_71:
+  '*': ''
+G31_8:
+  '*': ''
+G31_81:
+  '*': ''
+G31_82:
+  '*': ''
+G31_9:
+  '*': ''
+G31_91:
+  '*': ''
+G31_92:
+  '*': ''
+G32:
+  '*': ''
+G33:
+  '*': ''
+G34:
+  '*': ''
+G35:
+  '*': ''
+G36:
+  '*': ''
+G37:
+  '*': ''
+G38:
+  '*': ''
+G39:
+  '*': ''
+G42:
+  '*': ''
+G43:
+  '*': ''
+G45:
+  '*': ''
+G46:
+  '*': ''
+G474DOL:
+  '*': ''
+G474RUB:
+  '*': ''
+G5441:
+  '*': ''
+G5442:
+  '*': ''
+G5447:
+  '*': ''
+GD1:
+  '*': ''
+GUARANTOR_ADDRESS:
+  '*': ''
+GUARANTOR_CODE:
+  '*': ''
+GUARANTOR_NAME:
+  '*': ''
+G_WEIGHT:
+  '*': ''
+HS Code:
+  '*': ''
+HS Code Sure Level:
+  '*': ''
+HS_CODE:
+  '*': ''
+HS_CODE_DESC:
+  '*': ''
+IGM_DATE:
+  '*': ''
+IGM_NO:
+  '*': ''
+IMPORTER:
+  '*': ''
+IMPORTER_ADDRESS:
+  '*': ''
+IMPORTER_ADDRESS_1:
+  '*': ''
+IMPORTER_ADDRESS_2:
+  '*': ''
+IMPORTER_CITY:
+  '*': ''
+IMPORTER_DEPARTMENT:
+  '*': ''
+IMPORTER_DISTRICT:
+  '*': ''
+IMPORTER_ECONOMIC_KEY:
+  '*': ''
+IMPORTER_FAX:
+  '*': ''
+IMPORTER_ID:
+  '*': ''
+IMPORTER_NAME:
+  '*': ''
+IMPORTER_STATE:
+  '*': ''
+IMPORTER_TEL:
+  '*': ''
+IMPORT_ID:
+  '*': ''
+IM_EX:
+  '*': ''
+INCOTERM:
+  '*': ''
+INCOTERMS:
+  '*': ''
+INDEX_NO:
+  '*': ''
+INSURANCE:
+  '*': ''
+INSURANCE_CURRENCY:
+  '*': ''
+ITEM_CIF:
+  '*': ''
+ITEM_FOB:
+  '*': ''
+ITEM_FREIGHT:
+  '*': ''
+ITEM_INSURANCE:
+  '*': ''
+ITEM_NUMBER:
+  '*': ''
+Inbond Type:
+  '*': ''
+Indicator of true buyer:
+  '*': ''
+Indicator of true supplier:
+  '*': ''
+LOCAL_TAX:
+  '*': ''
+Last Vist Foreign Port:
+  '*': ''
+Loading Port:
+  '*': ''
+MANIFEST_DATE:
+  '*': ''
+MANIFEST_NUMBER:
+  '*': ''
+MANUFACTURE_YEAR:
+  '*': ''
+MERCHANDISE_STATE:
+  '*': ''
+MONTH:
+  '*': ''
+Manifest No:
+  '*': ''
+Marks & Numbers:
+  '*': ''
+Master Bill of Lading:
+  '*': ''
+Measure:
+  '*': ''
+Measure Unit:
+  '*': ''
+Measure in CM:
+  '*': ''
+Mode of Transportation:
+  '*': ''
+ND:
+  '*': ''
+N_WEIGHT:
+  '*': ''
+'Notify Party Address ':
+  '*': ''
+Notify Party Name:
+  '*': ''
+OPER_TYPE:
+  '*': ''
+ORDER:
+  '*': ''
+ORIGIN_COUNTRY:
+  '*': ''
+ORIGIN_COUNTRY_CODE:
+  '*': ''
+ORIGIN_PORT:
+  '*': ''
+PACKAGES:
+  '*': ''
+PAYEE_ADDRESS:
+  '*': ''
+PAYEE_CODE:
+  '*': ''
+PAYEE_NAME:
+  '*': ''
+PAYMENT:
+  '*': ''
+PHYSICAL_QUANTITY:
+  '*': ''
+PK_PORT:
+  '*': ''
+PLACE_OF_RECEIPT:
+  '*': ''
+PORT:
+  '*': ''
+POSTAL:
+  '*': ''
+PRICE_OF_CURRENCY:
+  '*': ''
+PRODUCER_NAME:
+  '*': ''
+PRODUCT:
+  '*': ''
+PRODUCT_DESC:
+  '*': ''
+Place of Receipt:
+  '*': ''
+Product Desc:
+  '*': ''
+QUANTITY:
+  '*': ''
+Quantity:
+  '*': ''
+Quantity Unit:
+  '*': ''
+RECORD:
+  '*': ''
+REF_NO:
+  '*': ''
+REG_DATE:
+  '*': ''
+REMARKS:
+  '*': ''
+Raw Consignee Addr Others:
+  '*': ''
+Raw Consignee Addr1:
+  '*': ''
+Raw Consignee Addr2:
+  '*': ''
+Raw Consignee Addr3:
+  '*': ''
+Raw Consignee Addr4:
+  '*': ''
+Raw Consignee Name:
+  '*': ''
+Raw Notify Party Addr Others:
+  '*': ''
+Raw Notify Party Addr1:
+  '*': ''
+Raw Notify Party Addr2:
+  '*': ''
+Raw Notify Party Addr3:
+  '*': ''
+Raw Notify Party Addr4:
+  '*': ''
+Raw Notify Party Name:
+  '*': ''
+Raw Shipper Addr Others:
+  '*': ''
+Raw Shipper Addr1:
+  '*': ''
+Raw Shipper Addr2:
+  '*': ''
+Raw Shipper Addr3:
+  '*': ''
+Raw Shipper Addr4:
+  '*': ''
+Raw Shipper Name:
+  '*': ''
+SALER:
+  '*': ''
+SALES_COUNTRY:
+  '*': ''
+SALES_COUNTRY_CODE:
+  '*': ''
+SERIAL_NUMBER:
+  '*': ''
+SERIE:
+  '*': ''
+SHIPPER:
+  '*': ''
+SHIPPER_ADDRESS:
+  '*': ''
+SHIPPER_CODE:
+  '*': ''
+SHIPPER_NAME:
+  '*': ''
+SHIPPING_COUNTRY:
+  '*': ''
+SHIPPING_COUNTRY_CODE:
+  '*': ''
+SHIPPING_NUMBER:
+  '*': ''
+SHIP_NAME:
+  '*': ''
+SUBITEM_FOB:
+  '*': ''
+SUBITEM_NUMBER:
+  '*': ''
+SUBITEM_QUANTITY:
+  '*': ''
+SUPPLIER_ADDRESS:
+  '*': ''
+SUPPLIER_COUNTRY:
+  '*': ''
+SUPPLIER_NAME:
+  '*': ''
+'Shipper Address ':
+  '*': ''
+Shipper Name:
+  '*': ''
+System Identity Id:
+  '*': ''
+TAX:
+  '*': ''
+TEL:
+  '*': ''
+TEU:
+  '*': ''
+TOTAL_CIF:
+  '*': ''
+TOTAL_FOB:
+  '*': ''
+TOTAL_FREIGHT:
+  '*': ''
+TOTAL_G_WEIGHT:
+  '*': ''
+TOTAL_INSURANCE:
+  '*': ''
+TOTAL_INV:
+  '*': ''
+TOTAL_N_WEIGHT:
+  '*': ''
+TRANS_AGENT:
+  '*': ''
+TRANS_CORP:
+  '*': ''
+TRANS_CORP_COUNTRY:
+  '*': ''
+TRANS_COUNTRY:
+  '*': ''
+TRANS_DOC_DATE:
+  '*': ''
+TRANS_DOC_NUMBER:
+  '*': ''
+TRANS_TYPE:
+  '*': ''
+TYPE:
+  '*': ''
+TYPE_OF_IMPORT:
+  '*': ''
+TYPE_OF_LOAD:
+  '*': ''
+TYPE_OF_PACKAGE:
+  '*': ''
+UAH_PRICE:
+  '*': ''
+UNIT_OF_COMMERCIAL_QUANTITY:
+  '*': ''
+UNIT_OF_PHYSICAL_QUANTITY:
+  '*': ''
+UNIT_OF_QUANTITY:
+  '*': ''
+UNIT_PRICE_EURO:
+  '*': ''
+UNIT_PRICE_INV:
+  '*': ''
+UNIT_PRICE_USD:
+  '*': ''
+US Clearing District:
+  '*': ''
+US_CIF:
+  '*': ''
+US_FOB:
+  '*': ''
+US_TAX:
+  '*': ''
+Unloading Port:
+  '*': ''
+VARIETEY:
+  '*': ''
+VARIETY:
+  '*': ''
+VERIFIER:
+  '*': ''
+VESSEL_NAME:
+  '*': ''
+Vessel Code:
+  '*': ''
+Vessel Country Code:
+  '*': ''
+Vessel Name:
+  '*': ''
+Voyage:
+  '*': ''
+Weight:
+  '*': ''
+Weight Unit:
+  '*': ''
+Weight in KG:
+  '*': ''
+YEAR:
+  '*': ''
+YEAR-ID:
+  '*': ''
+_id:
+  '*': ''
+direction:
+  '*': ''
+```
+
 ## China-to-US
 ```yaml
 '*': ''
